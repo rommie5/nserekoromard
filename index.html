@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <div class="background-elements">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <nav class="glass-nav">
+        <div class="nav-container">
+            <a href="#" class="logo">Nsereko Romard<span>.</span></a>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Work</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact" class="btn-primary btn-small">Let's Talk</a>
+            </div>
+            <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <section id="home" class="hero section-padding">
+            <div class="container hero-content hidden">
+                <span class="badge">Open for Collaboration</span>
+                <h1 class="hero-title">
+                    Building Robust <br>
+                    <span class="gradient-text">Full-Stack Solutions</span>
+                </h1>
+                <p class="hero-subtitle">Specializing in Laravel, Vue.js, and Flutter. Crafting secure, high-performance
+                    applications with a focus on UI/UX excellence.</p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn-primary">View My Projects</a>
+                    <a href="#contact" class="btn-secondary">Get in Touch</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about section-padding">
+            <div class="container">
+                <div class="about-grid hidden">
+                    <div class="about-text">
+                        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+                        <p>I am a passionate software developer focused on creating immersive and interactive digital
+                            experiences. With a strong foundation in modern web technologies, I love turning complex
+                            problems into elegant, user-friendly solutions.</p>
+                        <p>When I'm not coding, you can find me exploring new design trends, contributing to
+                            open-source, or learning new frameworks to stay ahead in the tech landscape.</p>
+                        <div class="stats-grid">
+                            <div class="stat-card glass-card">
+                                <h3>3+</h3>
+                                <span>Years Experience</span>
+                            </div>
+                            <div class="stat-card glass-card">
+                                <h3>20+</h3>
+                                <span>Projects Completed</span>
+                            </div>
+                            <div class="stat-card glass-card">
+                                <h3>10+</h3>
+                                <span>Happy Clients</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-visual">
+                        <div class="glass-card profile-card">
+                            <div class="image-placeholder" style="padding: 0; overflow: hidden;">
+                                <img src="assets/profile.jpeg" alt="Profile avatar"
+                                    style="width: 100%; height: 100%; object-fit: cover;">
+                            </div>
+                            <div class="profile-info">
+                                <h4>Nsereko Romard</h4>
+                                <p>Full Stack Developer</p>
+                                <div class="social-links">
+                                    <a href="#"><i data-lucide="github"></i></a>
+                                    <a href="#"><i data-lucide="linkedin"></i></a>
+                                    <a href="#"><i data-lucide="twitter"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects section-padding">
+            <div class="container">
+                <div class="section-header hidden">
+                    <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+                    <p>Solving real-world problems through code.</p>
+                </div>
+
+                <div class="bento-grid hidden">
+                    <a href="#" class="bento-card glass-card feature-1">
+                        <div class="card-image-bg" style="background: linear-gradient(45deg, #6366f1, #a855f7);"></div>
+                        <div class="card-content">
+                            <div class="tags"><span class="tag">Laravel</span><span class="tag">Vue.js</span></div>
+                            <h3>Contract Management System</h3>
+                            <p>Optimized enterprise solution with automated notifications.</p>
+                        </div>
+                        <i data-lucide="external-link" class="hover-icon"></i>
+                    </a>
+
+                    <a href="#" class="bento-card glass-card feature-2">
+                        <div class="card-image-bg" style="background: linear-gradient(45deg, #10b981, #3b82f6);"></div>
+                        <div class="card-content">
+                            <div class="tags"><span class="tag">Flutter</span><span class="tag">Real-time</span></div>
+                            <h3>Kisombwa Farm App</h3>
+                            <p>Real-time data monitoring for agricultural networks.</p>
+                        </div>
+                        <i data-lucide="external-link" class="hover-icon"></i>
+                    </a>
+
+                    <a href="#" class="bento-card glass-card feature-3">
+                        <div class="card-image-bg" style="background: linear-gradient(45deg, #f59e0b, #ef4444);"></div>
+                        <div class="card-content">
+                            <div class="tags"><span class="tag">SEO</span><span class="tag">Web Dev</span></div>
+                            <h3>Raise Up A Child School</h3>
+                            <p>Digital transformation and SEO for Ugandan education.</p>
+                        </div>
+                        <i data-lucide="external-link" class="hover-icon"></i>
+                    </a>
+
+                    <a href="#" class="bento-card glass-card feature-4">
+                        <div class="card-image-bg" style="background: linear-gradient(45deg, #f43f5e, #fb923c);"></div>
+                        <div class="card-content">
+                            <div class="tags"><span class="tag">View.js</span><span class="tag">Tailwind</span></div>
+                            <h3>St Mary's Junior School Website</h3>
+                            <p>A website for St Mary's Junior School located in Uganda</p>
+                        </div>
+                        <i data-lucide="external-link" class="hover-icon"></i>
+                    </a>
+
+                    <a href="#" class="bento-card glass-card feature-5">
+                        <div class="card-image-bg" style="background: linear-gradient(45deg, #0ea5e9, #38bdf8);"></div>
+                        <div class="card-content">
+                            <div class="tags"><span class="tag">PHP</span><span class="tag">MySQL</span></div>
+                            <h3>Genda Herbal </h3>
+                            <p>A herbalist management system built in PHP.</p>
+                        </div>
+                        <i data-lucide="external-link" class="hover-icon"></i>
+                    </a>
+
+                    <a href="#" class="bento-card glass-card feature-6">
+                        <div class="card-image-bg" style="background: linear-gradient(45deg, #8b5cf6, #d946ef);"></div>
+                        <div class="card-content">
+                            <div class="tags"><span class="tag">Vue 3</span><span class="tag">Flask</span></div>
+                            <h3>Report Management System</h3>
+                            <p>A report management system built in Vue 3 and Flask.</p>
+                        </div>
+                        <i data-lucide="external-link" class="hover-icon"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills section-padding">
+            <div class="container">
+                <div class="section-header hidden">
+                    <h2 class="section-title">Technical <span class="gradient-text">Arsenal</span></h2>
+                </div>
+
+                <div class="skills-grid hidden">
+                    <div class="skill-card glass-card">
+                        <i data-lucide="layers"></i>
+                        <h3>Full Stack</h3>
+                        <p>Laravel, Django, Vue.js,ASP.NET, Tailwind CSS</p>
+                    </div>
+                    <div class="skill-card glass-card">
+                        <i data-lucide="shield-check"></i>
+                        <h3>Security & OS</h3>
+                        <p>Kali Linux, Networking,Windows</p>
+                    </div>
+                    <div class="skill-card glass-card">
+                        <i data-lucide="smartphone"></i>
+                        <h3>Mobile</h3>
+                        <p>Flutter, Dart, React Native</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact section-padding">
+            <div class="container">
+                <div class="contact-wrapper hidden">
+                    <div class="contact-info">
+                        <h2 class="section-title">Let's build <span class="gradient-text">the future</span></h2>
+                        <p>Based in Kampala, Uganda. Available for remote work and technical consultations.</p>
+
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <i data-lucide="mail"></i>
+                                <div>
+                                    <h4>Email</h4>
+                                    <a href="mailto:your-email@example.com">Contact via Email</a>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i data-lucide="map-pin"></i>
+                                <div>
+                                    <h4>Location</h4>
+                                    <p>Kampala, Uganda</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form class="glass-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary w-full">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
